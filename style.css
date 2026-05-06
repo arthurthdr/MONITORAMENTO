@@ -1,0 +1,98 @@
+:root {
+  --verde-escuro: #085c00;
+  --verde: #41a204;
+  --azul: #0031D3;
+  --creme: #fffffb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: var(--creme);
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: var(--verde-escuro);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header h1 {
+  margin-bottom: 5px;
+}
+
+/* SEÇÃO */
+.monitoramento {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.monitoramento h2 {
+  color: var(--azul);
+  margin-bottom: 40px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: var(--verde-escuro);
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 30px;
+  font-weight: bold;
+  color: var(--verde);
+}
+
+.card span {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* CARD DESTAQUE */
+.destaque {
+  background: var(--verde);
+  color: white;
+}
+
+.destaque p {
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 40px;
+  background: var(--azul);
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+
